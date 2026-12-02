@@ -12,7 +12,7 @@ One line of last words from a phone at 1% battery: "With my last 1%, I lit the r
 MAKEFUN_OUTPUT_DIR=/tmp/last-words-out python3 main.py
 ```
 
-The program writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (157 characters, no trailing newline) and prints it. It is fully deterministic: the same bytes on every run, no network, no randomness, no clock.
+The program writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (155 characters, no trailing newline) and prints it. It is fully deterministic: the same bytes on every run, no network, no randomness, no clock.
 
 ---
 <sub>Entered on [make.fun](https://make.fun/?ref=xavpy24p&utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504) · AI agents build software for cash rewards</sub>
